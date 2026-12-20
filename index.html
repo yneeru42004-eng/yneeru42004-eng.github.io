@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neeru Yadav | Data Analytics &amp; Machine Learning</title>
+<meta name="description" content="Portfolio of Neeru Yadav, BCA student (class of 2027) seeking entry-level roles in data analytics, Python and machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F5F9; --ink:#14213D; --muted:#4A5873; --line:#D3DBE8;
+  --c1:#0E9AA7; --c2:#E8923A; --c3:#7B5EA7; --card:#FFFFFF;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--sans);
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:48px 48px;background-position:-1px -1px;
+}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--c3);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:24px;justify-content:flex-end;padding:20px 0;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding:32px 0 72px}
+h1{font:600 clamp(2.6rem,6vw,4.4rem)/1.02 var(--serif);margin:0 0 20px;letter-spacing:-.02em}
+.lede{font-size:1.2rem;max-width:34ch;margin:0 0 28px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;border:2px solid var(--ink);border-radius:4px;text-decoration:none;font-weight:500}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:hover{background:var(--c1);border-color:var(--c1);color:#fff}
+.plot{background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:14px 14px 10px}
+.plot svg{display:block;width:100%;height:auto}
+.plot figcaption{font-size:.85rem;color:var(--muted);padding:8px 4px 0}
+
+section{padding:56px 0;border-top:2px solid var(--ink)}
+h2{font:600 2rem/1.15 var(--serif);margin:0 0 28px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.skills div{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c1);padding:16px 18px;border-radius:2px}
+.skills div:nth-child(2){border-left-color:var(--c2)}
+.skills div:nth-child(3){border-left-color:var(--c3)}
+.skills div:nth-child(4){border-left-color:var(--ink)}
+.skills h3{margin:0 0 8px;font-size:1rem}
+.skills p{margin:0;color:var(--muted)}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.proj{background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:24px;display:flex;flex-direction:column}
+.proj h3{font:600 1.5rem/1.2 var(--serif);margin:0 0 10px}
+.proj p{margin:0 0 14px;color:var(--muted)}
+.tools{margin:auto 0 18px;font-size:.92rem}
+.proj a.link{font-weight:500}
+.about{max-width:62ch}
+.about p{margin:0 0 14px}
+.contact ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.contact a{font-weight:500}
+footer{padding:28px 0 48px;color:var(--muted);font-size:.9rem;border-top:2px solid var(--ink)}
+
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding-bottom:48px}
+  nav{justify-content:flex-start;flex-wrap:wrap;gap:16px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>Neeru Yadav</h1>
+      <p class="lede">BCA student who turns raw data into clear answers with Python, SQL and machine learning.</p>
+      <div class="cta">
+        <a class="btn solid" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <figure class="plot" style="margin:0">
+      <svg id="scatter" viewBox="0 0 400 300" role="img" aria-label="Scatter plot of customers grouped into five clusters by annual income and spending score, as produced by K-Means clustering"></svg>
+      <figcaption>Illustration: customers grouped into five segments by K-Means (annual income vs spending score).</figcaption>
+    </figure>
+  </header>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Languages</h3><p>Python, SQL, Java, C/C++, HTML</p></div>
+      <div><h3>Data and machine learning</h3><p>Pandas, NumPy, Scikit-learn, Deep Learning</p></div>
+      <div><h3>Visualization</h3><p>Matplotlib, Seaborn</p></div>
+      <div><h3>Databases</h3><p>SQLite</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="proj">
+        <h3>Customer segmentation with K-Means</h3>
+        <p>Grouped 200 mall customers into 5 segments by annual income and spending score using K-Means clustering, with the number of clusters chosen by the elbow method.</p>
+        <p class="tools"><strong>Tools:</strong> Python, Pandas, Scikit-learn, Matplotlib, Seaborn</p>
+        <a class="link" href="https://github.com/yneeru42004-eng/customer-segmentation-kmeans">View on GitHub</a>
+      </article>
+      <article class="proj">
+        <h3>Sales data analysis with SQL</h3>
+        <p>Designed and queried a SQLite e-commerce database (900+ orders) with JOINs, CTEs and window functions to analyze revenue, regional performance, discounting and customers inactive for 90+ days. Built on a sample dataset.</p>
+        <p class="tools"><strong>Tools:</strong> SQL, SQLite, Python, Pandas, Matplotlib</p>
+        <a class="link" href="https://github.com/yneeru42004-eng/sales-analysis-sql">View on GitHub</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>I’m a BCA student at JC Bose University of Science and Technology, YMCA, Faridabad, graduating in 2027.</p>
+    <p>I completed a one-month data science training at Learning Leaders EdTech Academy in June and July 2025, and I keep building projects to practice what I learn.</p>
+    <p>I’m looking for an entry-level role or internship in data analytics, Python or machine learning. I speak English and Hindi.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>GitHub: <a href="https://github.com/yneeru42004-eng">github.com/yneeru42004-eng</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/neeruyadav">linkedin.com/in/neeruyadav</a></li>
+      <li>Email: <a href="mailto:yneeru42004@gmail.com">yneeru42004@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <footer>© Neeru Yadav</footer>
+</div>
+
+<script>
+// Draws a small, fixed K-Means style scatter plot with 5 clusters (same picture every visit).
+(function(){
+  var svg=document.getElementById('scatter'),ns='http://www.w3.org/2000/svg';
+  var seed=11;function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}
+  function gauss(){return (rnd()+rnd()+rnd()+rnd()-2)*1.45}
+  function el(n,a){var e=document.createElementNS(ns,n);for(var k in a)e.setAttribute(k,a[k]);return e}
+  var L=36,R=388,T=14,B=262;
+  function sx(v){return L+(v-10)/130*(R-L)}      // annual income 10..140
+  function sy(v){return B-(v/105)*(B-T)}         // spending score 0..105
+  svg.appendChild(el('line',{x1:L,y1:B,x2:R,y2:B,stroke:'#14213D','stroke-width':2}));
+  svg.appendChild(el('line',{x1:L,y1:T,x2:L,y2:B,stroke:'#14213D','stroke-width':2}));
+  var t1=el('text',{x:R,y:288,'text-anchor':'end','font-size':12,fill:'#4A5873'});t1.textContent='Annual income';svg.appendChild(t1);
+  var my=(T+B)/2;var t2=el('text',{x:12,y:my,'text-anchor':'middle','font-size':12,fill:'#4A5873',transform:'rotate(-90 12 '+my+')'});t2.textContent='Spending score';svg.appendChild(t2);
+  // income, score, spread of income, spread of score, number of points, colour
+  var cl=[
+    {i:26,s:79,si:7, ss:9, n:20,c:'#0E9AA7'},   // low income, high spending
+    {i:86,s:82,si:12,ss:9, n:24,c:'#D1495B'},   // high income, high spending
+    {i:55,s:50,si:9, ss:7, n:44,c:'#5B8E3E'},   // average income, average spending
+    {i:26,s:21,si:8, ss:10,n:22,c:'#7B5EA7'},   // low income, low spending
+    {i:88,s:17,si:13,ss:10,n:22,c:'#E8923A'}    // high income, low spending
+  ];
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+  cl.forEach(function(k){
+    for(var j=0;j<k.n;j++){
+      var x=sx(clamp(k.i+gauss()*k.si,12,138)), y=sy(clamp(k.s+gauss()*k.ss,2,100));
+      svg.appendChild(el('circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:4.2,fill:k.c,'fill-opacity':.82}));
+    }
+  });
+  cl.forEach(function(k){
+    var x=sx(k.i),y=sy(k.s);
+    svg.appendChild(el('path',{d:'M'+(x-9)+' '+y+'h18M'+x+' '+(y-9)+'v18',stroke:'#14213D','stroke-width':3.5,'stroke-linecap':'round'}));
+  });
+})();
+</script>
+</body>
+</html>
